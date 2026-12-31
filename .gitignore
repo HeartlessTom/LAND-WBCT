@@ -1,0 +1,13 @@
+# Upload source files only. Do not store local data or configuration in the repository.
+*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/config.template.json
+!/model.py
+!/roi.py
+!/pipeline.py
+!/analysis.py
+!/localize.py
+!/test_land.py
+

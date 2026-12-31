@@ -1,0 +1,6 @@
+numpy==2.2.6
+scipy==1.15.3
+SimpleITK==2.5.2
+scikit-learn==1.6.1
+torch==2.7.1
+# Optional: install nnunetv2==2.6.2 separately for the localization stage.

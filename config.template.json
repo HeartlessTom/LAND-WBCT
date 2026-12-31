@@ -1,0 +1,46 @@
+{
+  "input": {
+    "spacing_mm": null,
+    "margin_mm": null,
+    "directional_margin_mm": null,
+    "clip": null,
+    "long_side": null,
+    "canvas_size": null,
+    "imagenet_mean": null,
+    "imagenet_std": null
+  },
+  "model": {
+    "variant": null,
+    "attention_hidden": null,
+    "head_hidden": null,
+    "dropout": null,
+    "chunk_slices": null,
+    "activation_checkpointing": null,
+    "cascade": null
+  },
+  "training": {
+    "seed": null,
+    "epochs": null,
+    "head_warmup_epochs": null,
+    "backbone_lr": null,
+    "head_lr": null,
+    "weight_decay": null,
+    "patients_per_update": null,
+    "gradient_clip_norm": null,
+    "rotation_degrees": null,
+    "attention_weight": null,
+    "attention_floor": null,
+    "initialization": null
+  },
+  "subtype": {
+    "C": null,
+    "max_iter": null,
+    "tol": null
+  },
+  "analysis": {
+    "threshold": null,
+    "seed": null,
+    "replicates": null,
+    "paired_replicates": null
+  }
+}
